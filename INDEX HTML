@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B3B45">
+<meta name="description" content="NeoPay: payment links, QR codes and invoices for small businesses in India, through licensed payment gateways such as Razorpay.">
+<title>NeoPay | Payment links, QR and invoices</title>
+<style>
+:root{--hd:#0B3B45;--acc:#0E8F8A;--bg:#F3F7F8;--card:#fff;--ink:#10252B;--mut:#5A6E75;--line:#DCE5E8;--warn:#FFF1C2}
+@media(prefers-color-scheme:dark){:root{--bg:#0B1417;--card:#14222A;--ink:#E6F0F2;--mut:#8FA5AC;--line:#24373F;--acc:#35C7BF;--warn:#3A3112}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-top:env(safe-area-inset-top)}
+header{background:var(--hd);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;gap:12px}
+header a{color:#fff;text-decoration:none}.logo{font-weight:700;font-size:20px;letter-spacing:-.4px}
+nav{display:flex;gap:14px;font-size:14px;overflow-x:auto}nav a{opacity:.9;white-space:nowrap}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:30px;line-height:1.2;margin:8px 0 10px;letter-spacing:-.6px}h2{font-size:20px;margin:22px 0 8px}.mut{color:var(--mut);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.btn{display:inline-block;background:var(--acc);color:#04201F;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600;margin:6px 8px 6px 0}
+.btn.o{background:none;border:1px solid var(--line);color:var(--ink)}
+.note{background:var(--warn);border-radius:10px;padding:10px 12px;font-size:14px;margin:12px 0}
+ul{padding-left:20px}a{color:var(--acc)}table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-top:1px solid var(--line);padding:8px 4px;text-align:left;vertical-align:top}
+footer{border-top:1px solid var(--line);padding:18px 16px 30px;font-size:13px;color:var(--mut);text-align:center}footer a{color:var(--mut);margin:0 6px}
+</style></head><body>
+<header><a href="#home" class="logo">NeoPay</a><nav><a href="#home">Home</a><a href="#services">Services</a><a href="#partners">Partners</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<div class="wrap" id="v"></div>
+<footer><a href="#privacy">Privacy Policy</a>·<a href="#terms">Terms of Service</a>·<a href="#refund">Refund Policy</a>·<a href="#contact">Contact</a>
+<p>NeoPay is a software and payments-collection service. It is not a bank, wallet or lender and does not hold customer funds. Online payments are processed by licensed payment gateways.</p>
+<p>© 2026 NeoPay, Hyderabad, India. All rights reserved.</p></footer>
+<script>
+const OWNER="Mohammed Altaf Hussain Khan";
+const C={email:"neopay3india@gmail.com",phone:"+91 86880 51389",tel:"+918688051389",wa:"918688051389",addr:"Hyderabad, Telangana, India"};
+const P={
+home:()=>`<h1>Payment links, QR codes and invoices for small businesses</h1>
+<p>NeoPay helps shops, freelancers and service providers in India collect payments from their customers through simple links, QR codes and invoices. Online payments are processed securely by licensed payment gateways such as Razorpay.</p>
+<a class="btn" href="#services">See services</a><a class="btn o" href="#contact">Contact us</a>
+<div class="card"><h2 style="margin-top:0">How it works</h2><ul><li>Create a payment link or QR code for any amount</li><li>Share it on WhatsApp or SMS, or print it for your shop</li><li>Your customer pays by UPI, card or net banking on the gateway's secure page</li><li>Track payments, refunds and settlements in one place</li></ul></div>
+<div class="card"><h2 style="margin-top:0">Who it is for</h2><ul><li>Small shops and stalls</li><li>Freelancers and consultants</li><li>Coaching, tuition and service businesses</li></ul></div>`,
+services:()=>`<h1>Services</h1>
+<div class="card"><h2 style="margin-top:0">Payment links</h2><p>Create a link for a fixed or open amount and share it with your customer.</p></div>
+<div class="card"><h2 style="margin-top:0">QR codes</h2><p>A QR code for your shop, stall or event so customers can pay from any UPI app.</p></div>
+<div class="card"><h2 style="margin-top:0">Invoices</h2><p>Send invoices with a pay button and keep a record of what is paid and pending.</p></div>
+<div class="card"><h2 style="margin-top:0">Refund tracking</h2><p>See refund requests and their status in one place.</p></div>
+<div class="card"><h2 style="margin-top:0">Payouts and reports</h2><p>Simple reports of your collections and settlements.</p></div>
+<h2>Pricing</h2><p>Early-access pricing is shared on request, please <a href="#contact">contact us</a>. Payment gateway charges are levied by the gateway as per its published rates.</p>
+<h2>Service area</h2><p>India. All amounts are in Indian rupees (INR).</p>`,
+partners:()=>`<h1>Partners</h1><p>NeoPay does not process or hold money itself. Payments are handled by licensed partners under their own approvals.</p>
+<div class="card"><table><tr><th>Partner</th><th>Role</th><th>Status</th></tr>
+<tr><td>Razorpay</td><td>Payment collection, links, QR, invoices, refunds</td><td>Account activation in progress</td></tr>
+<tr><td>Cashfree</td><td>Payment collection and payouts</td><td>Planned</td></tr>
+<tr><td>Other RBI-authorised gateways</td><td>Additional payment options</td><td>Planned</td></tr>
+<tr><td>Licensed partner banks</td><td>Account and banking features</td><td>Planned, subject to agreements and approvals</td></tr></table></div>
+<div class="note">A status of "Planned" means the feature is not available yet. We will update this page when a partner is live.</div>`,
+about:()=>`<h1>About NeoPay</h1><p>NeoPay is a small payments software business run by ${OWNER} from Hyderabad, India. Our goal is to make digital payments simple for small businesses.</p><p>We start with payment collection through licensed payment gateways. As the business grows and the right approvals are in place, we plan to add more services together with licensed partners.</p><div class="note">NeoPay is not a bank, wallet or lender and does not hold customer funds.</div>`,
+contact:()=>`<h1>Contact us</h1><div class="card"><p><b>Business name:</b> NeoPay</p><p><b>Owner:</b> ${OWNER}</p><p><b>Email:</b> <a href="mailto:${C.email}">${C.email}</a></p><p><b>Mobile:</b> <a href="tel:${C.tel}">${C.phone}</a></p><p><b>WhatsApp:</b> <a href="https://wa.me/${C.wa}">Message us</a></p><p><b>Address:</b> ${C.addr}</p><p class="mut">Support hours: Monday to Saturday, 10 am to 6 pm IST. We aim to reply within 2 working days.</p></div><h2>Grievances</h2><p>For complaints, email or call us with the subject "Grievance". We will acknowledge within 2 working days and aim to resolve within 15 days.</p>`,
+privacy:()=>`<h1>Privacy Policy</h1><p class="mut">Last updated: December 2026</p>
+<h2>What we collect</h2><p>Only what you give us: name, mobile number, email and messages you send us.</p>
+<h2>How we use it</h2><p>To reply to you, provide the service and meet legal duties. We do not sell your data.</p>
+<h2>Payments</h2><p>Card, UPI and bank details are handled by the payment gateway on its own secure pages. NeoPay does not store card numbers, CVV, UPI PINs or passwords.</p>
+<h2>Sharing</h2><p>We share data only with service providers needed to run the service, or when the law requires it.</p>
+<h2>Your rights</h2><p>You may ask to see, correct or delete your data by contacting us. We follow applicable Indian law, including the Digital Personal Data Protection Act, 2023.</p>`,
+terms:()=>`<h1>Terms of Service</h1><p class="mut">Last updated: December 2026</p>
+<h2>Service</h2><p>NeoPay provides software for creating payment links, QR codes and invoices. Payments are processed by licensed third-party providers such as Razorpay.</p>
+<h2>Not a bank</h2><p>NeoPay is not a bank, wallet or lender and does not hold customer funds.</p>
+<h2>Your responsibilities</h2><p>Give accurate information, use the service lawfully, and do not use it for fraud, money laundering or prohibited goods and services.</p>
+<h2>Availability</h2><p>The service is in early access and may change or pause.</p>
+<h2>Liability</h2><p>To the extent allowed by law, NeoPay is not liable for losses caused by third-party providers, outages or misuse.</p>
+<h2>Law</h2><p>These terms follow Indian law. Courts at Hyderabad, Telangana have jurisdiction.</p>`,
+refund:()=>`<h1>Refund and Cancellation Policy</h1><p class="mut">Last updated: December 2026</p>
+<h2>Fees</h2><p>Any fee for NeoPay services is agreed in writing before you pay. If a paid service is not delivered, write to us within 7 days with your payment reference and we will refund after checking.</p>
+<h2>Payments to a business</h2><p>When you pay another business through a NeoPay link, that business's refund rules apply. Contact the business first.</p>
+<h2>Refund timelines</h2><p>Approved refunds go back to the original payment method. Banks usually take 5 to 7 working days.</p>
+<h2>Failed payments</h2><p>If money is debited but the payment fails, it is normally auto-reversed within 5 to 7 working days. If not, write to us with the payment reference.</p>
+<h2>Cancellation</h2><p>You can stop using NeoPay at any time by writing to us.</p>`};
+function go(){let k=(location.hash||'#home').slice(1);if(!P[k])k='home';document.getElementById('v').innerHTML=P[k]();document.title='NeoPay | '+k;window.scrollTo(0,0)}
+addEventListener('hashchange',go);go();
+</script></body></html>
